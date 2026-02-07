@@ -1,0 +1,84 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamEstate</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="container">
+        <div class="logo">DreamEstate</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/listings/">Listings</a>
+            <!-- <a href="/about/">About</a> -->
+        </nav>
+    </div>
+</header>
+
+{% block content %}{% endblock %}
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-col">
+            <h3 class="footer-logo">DreamEstate</h3>
+            <p>
+                Your trusted platform to buy, sell, and rent premium
+                properties across top cities.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/listings/">Properties</a></li>
+                <!-- <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li> -->
+            </ul>
+        </div>
+
+        <!-- Property Types -->
+        <div class="footer-col">
+            <h4>Property Types</h4>
+            <ul>
+                <li><a href="#">Apartments</a></li>
+                <li><a href="#">Villas</a></li>
+                <li><a href="#">Plots</a></li>
+                <li><a href="#">Commercial</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>📍 Chennai, India</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ support@dreamestate.com</p>
+
+            <!-- <div class="socials">
+                <a href="#">FB</a>
+                <a href="#">IG</a>
+                <a href="#">TW</a>
+            </div> -->
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 DreamEstate. All Rights Reserved.
+    </div>
+</footer>
+
+
+</body>
+</html>

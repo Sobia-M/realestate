@@ -1,0 +1,169 @@
+{% extends 'realestate/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- Hero with Search -->
+<section class="hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content container">
+        <h1>Find Your Dream Property</h1>
+        <p>Search Apartments, Villas, Lands & More</p>
+
+        <!-- SEARCH FORM (THIS IS REQUIRED) -->
+        <form class="search-bar" action="/listings/" method="get">
+            <input
+                type="text"
+                name="q"
+                placeholder="Search for city, area or project"
+                required
+            >
+            <button type="submit" class="btn-primary">
+                🔍 Search
+            </button>
+        </form>
+    </div>
+</section>
+
+
+<!-- Property Categories -->
+<section class="categories container">
+    <div class="section-header">
+        <h2 class="section-title">Explore Property Types</h2>
+        <p class="section-subtitle">
+            Discover a wide range of residential and commercial properties
+            designed to match your lifestyle and investment needs.
+        </p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="cat-card">
+            <img src="{% static 'images/apartment1.jpg' %}" alt="Apartment">
+            <div class="cat-info">
+                <h4>Apartments</h4>
+                <p>Modern flats in prime residential communities.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/villa1.jpeg' %}" alt="Villa">
+            <div class="cat-info">
+                <h4>Villas</h4>
+                <p>Independent luxury homes with premium amenities.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/plot1.jpg' %}" alt="Plots">
+            <div class="cat-info">
+                <h4>Plots / Land</h4>
+                <p>Residential and commercial land for future growth.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/plot2.jpg' %}" alt="Independent House">
+            <div class="cat-info">
+                <h4>Independent House</h4>
+                <p>Standalone houses offering privacy and space.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/villa3.webp' %}" alt="Farm House">
+            <div class="cat-info">
+                <h4>Farm House</h4>
+                <p>Peaceful countryside homes close to nature.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/villa4.jpg' %}" alt="Duplex">
+            <div class="cat-info">
+                <h4>Duplex</h4>
+                <p>Spacious multi-level homes for large families.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/villa5.jpg' %}" alt="Commercial">
+            <div class="cat-info">
+                <h4>Commercial</h4>
+                <p>Properties ideal for business and investment.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/city1.jpg' %}" alt="Office Space">
+            <div class="cat-info">
+                <h4>Office Space</h4>
+                <p>Workspaces in prime business locations.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/city2.jpg' %}" alt="Shops">
+            <div class="cat-info">
+                <h4>Shops</h4>
+                <p>Retail spaces in high-footfall areas.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/co-living.jpg' %}" alt="Warehouse">
+            <div class="cat-info">
+                <h4>Warehouse</h4>
+                <p>Storage and logistics facilities for businesses.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/apartment2.jpg' %}" alt="Co Living">
+            <div class="cat-info">
+                <h4>Co-Living</h4>
+                <p>Affordable shared living with modern comforts.</p>
+            </div>
+        </div>
+
+        <div class="cat-card">
+            <img src="{% static 'images/villa1.jpeg' %}" alt="Luxury Homes">
+            <div class="cat-info">
+                <h4>Luxury Homes</h4>
+                <p>Exclusive high-end homes for premium lifestyles.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- Featured Listings -->
+<section class="featured container">
+    <h2>Featured Listings</h2>
+    <div class="grid">
+        <div class="listing-card">
+            <img src="{% static 'images/apartment1.jpg' %}" alt="Modern Apartment">
+            <h3>Modern Apartment</h3>
+            <p>$450,000 · 3 BHK</p>
+        </div>
+        <div class="listing-card">
+            <img src="{% static 'images/villa1.jpeg' %}" alt="Luxury Villa">
+            <h3>Luxury Villa</h3>
+            <p>$1,200,000 · 4 BHK</p>
+        </div>
+    </div>
+</section>
+
+<!-- Top Cities -->
+<section class="top-cities container">
+    <h2>Top Cities</h2>
+    <div class="grid">
+        <div class="city-card"><img src="{% static 'images/city1.jpg' %}" alt="City"></div>
+        <div class="city-card"><img src="{% static 'images/city2.jpg' %}" alt="City"></div>
+    </div>
+</section>
+
+{% endblock %}
